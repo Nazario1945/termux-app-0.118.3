@@ -37,4 +37,4 @@ jobs:
         uses: actions/upload-artifact@v4
         with:
           name: termux-app-release-armeabi-v7a
-          path: app/build/outputs/apk/release/*-armeabi-v7a.apk
+          path: app/build/outputs/apk/release/*_armeabi-v7a.apk
